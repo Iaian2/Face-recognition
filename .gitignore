@@ -1,0 +1,37 @@
+# Maven
+facesystem/**/target/
+facesystem/.mvn/wrapper/
+
+# Node
+face-get/node_modules/
+face-get/package-lock.json
+face-get/dist/
+face-web/node_modules/
+face-web/package-lock.json
+face-web/dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.project
+.classpath
+.settings/
+
+# ArcSoft DLL (48MB, 需自行下载)
+ArcSoft_ArcFace_Java_Windows_x64_V3.0/libs/WIN64/*.dll
+
+# 临时文件
+*.log
+*.tmp
+_temp*/
+_sdk*/
+_sdktest/
+_readnotes/
+
+# 本地配置（含真实密钥）
+application-local.yml
+
+# 系统文件
+.DS_Store
+Thumbs.db
